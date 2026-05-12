@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.env
+
+# Outputs
+Results/
+new_output/
+*.npz
+*.log
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Backup files
+*.SCHIVE_BACKUP
+*.CHAVANIS_BACKUP
+*.SMHM_BACKUP
+*.PRE_FIX_BACKUP
+*.backup_*
+
+# SPARC data files (do not commit, distributed by SPARC authors)
+Rotmod_LTG/
+galaxy sample profile.txt
